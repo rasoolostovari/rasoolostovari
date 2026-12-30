@@ -8,6 +8,7 @@
 
 <p>
   <a href="https://github.com/rasoolostovari?tab=repositories"><img src="https://img.shields.io/badge/GitHub-rasoolostovari-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/rasool-ostovari-65722523a"><img src="https://img.shields.io/badge/LinkedIn-Rasool_Ostovari-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://doi.org/10.5281/zenodo.25393658"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25393658-0f766e?style=flat-square" alt="Zenodo DOI" /></a>
   <a href="mailto:rasool.ostovari@hafez.shirazu.ac.ir"><img src="https://img.shields.io/badge/Email-Contact-4f46e5?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
